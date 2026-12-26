@@ -1,6 +1,7 @@
 ﻿using RimWorld;
 using System;
 using System.Collections.Generic;
+using Infusion.Comps;
 using Verse;
 
 namespace Infusion.OnHitWorkers

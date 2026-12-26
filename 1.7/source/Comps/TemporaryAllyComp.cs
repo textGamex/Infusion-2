@@ -1,4 +1,5 @@
-﻿using Verse;
+﻿using Infusion.Comps;
+using Verse;
 
 namespace Infusion
 {
