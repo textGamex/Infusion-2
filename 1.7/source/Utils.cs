@@ -43,9 +43,9 @@ namespace Infusion
 
         public static Color GetTierColor(TierDef def)
         {
-            if (Settings.tierColorOverride.ContainsKey(def))
+            if (Settings.tierColorOverride.TryGetValue(def, out var color))
             {
-                return Settings.tierColorOverride[def];
+                return color;
             }
             return def.color;
         }
